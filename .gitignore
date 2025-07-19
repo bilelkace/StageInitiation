@@ -1,0 +1,23 @@
+# Ignorer les fichiers d'environnement
+.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dossiers de dépendances
+node_modules/
+venv/
+env/
+.idea/ # Si vous utilisez WebStorm/IntelliJ
+.vscode/ # Si vous utilisez VS Code (facultatif, si vous ne voulez pas partager les paramètres de l'éditeur)
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Fichiers spécifiques au système d'exploitation
+.DS_Store
+Thumbs.db
